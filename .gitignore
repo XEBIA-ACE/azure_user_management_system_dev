@@ -1,0 +1,9 @@
+node_modules
+dist
+coverage
+*.log
+
+# Local environment files — never commit real configuration or secrets
+.env
+.env.*
+!.env.example
