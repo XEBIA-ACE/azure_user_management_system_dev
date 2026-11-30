@@ -1,0 +1,16 @@
+/* Design tokens as CSS custom properties. Must stay in sync with tokens.ts. */
+:root {
+  --color-primary-500: #007bff;
+  --color-secondary-500: #6c757d;
+  --color-success-500: #28a745;
+  --color-danger-500: #dc3545;
+  --color-accent-500: #ffc107;
+  --color-background-500: #f8f9fa;
+  --color-text-500: #343a40;
+
+  --color-primary: var(--color-primary-500);
+  --color-error: var(--color-danger-500);
+  --color-surface: var(--color-background-500);
+
+  --font-family-base: 'Segoe UI', sans-serif;
+}
